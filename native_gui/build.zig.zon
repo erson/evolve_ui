@@ -1,0 +1,7 @@
+.{
+    .name = .self_improving_gui,
+    .version = "0.1.0",
+    .fingerprint = 0x2974bbeb66318d09,
+    .dependencies = .{},
+    .paths = .{ "build.zig", "src" },
+}

@@ -1,0 +1,49 @@
+# Zig build artifacts
+zig-cache/
+zig-out/
+.zig-cache/
+
+# Native GUI build
+native_gui/zig-cache/
+native_gui/.zig-cache/
+native_gui/zig-out/
+
+# Executables
+*.exe
+*.pdb
+*.obj
+*.o
+
+# Archives
+*.zip
+*.tar.gz
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Zig compiler (don't include in repo)
+zig-x86_64-windows-*/
+
+# Lua artifacts
+lua/*.log
+
+# Browser submodule (if not needed)
+browser/
+
+# Desktop GUI (Python version)
+desktop_gui/__pycache__/
+desktop_gui/*.pyc
+
+# Libs (can be downloaded)
+native_gui/libs/imgui/
+native_gui/libs/imgui-*/
+native_gui/libs/cimgui/
+native_gui/libs/glad/
+native_gui/libs/lua/
+native_gui/libs/*.zip
+native_gui/libs/*.tar.gz
